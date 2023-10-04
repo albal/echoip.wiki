@@ -1,6 +1,6 @@
 # Welcome to the **echoip** wiki!
 
-This page gives you basic steps on how to run Echoip (ifconfig Docker image) with on Azure Websites
+This page gives you basic steps on how to run Echoip (ifconfig Docker image) on Azure Websites
 
 Create a new App Service on Azure with the following details: 
 1. Select your subscription and resource group
